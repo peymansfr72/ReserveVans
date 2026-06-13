@@ -1,19 +1,37 @@
-# Getting Started
-Install the dependencies and run the project
-```
+Hotelme
+Description
+
+This is a Van Booking Website  where you can book a van for your holiday.
+Features
+
+Selecting date and time
+Showing realtime prices
+Avoiding multi reserving
+
+Technologies
+
+React 18
+Router 6.2 
+
+Clone the repository
+Install the dependencies
+
+Install the dependencies
 npm install
-npm start
-```
 
-Head over to https://vitejs.dev/ to learn more about configuring vite
-## About Scrimba
+Create a .env.local file in the root directory and add the following environment variables
 
-At Scrimba our goal is to create the best possible coding school at the cost of a gym membership! 💜
-If we succeed with this, it will give anyone who wants to become a software developer a realistic shot at succeeding, regardless of where they live and the size of their wallets 🎉
-The Fullstack Developer Path aims to teach you everything you need to become a Junior Developer, or you could take a deep-dive with one of our advanced courses 🚀
+npm run dev
 
-- [Our courses](https://scrimba.com/courses)
-- [The Frontend Career Path](https://scrimba.com/fullstack-path-c0fullstack)
-- [Become a Scrimba Pro member](https://scrimba.com/pricing)
+Open http://localhost:3000 with your browser to see the result. Contributing
 
-Happy Coding!
+Pull requests are welcome. For major changes, please open an issue first to discuss what you would like to change. Please make sure to update tests as appropriate.
+
+Author
+
+    Peyman Safari
+Contact
+
+Gmail: mailto:peymansfr72@gmail.com
+
+Linkedin: psafari
