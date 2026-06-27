@@ -1,4 +1,4 @@
-Hotelme
+VanBooking
 Description
 
 This is a Van Booking Website  where you can book a van for your holiday.
